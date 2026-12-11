@@ -53,6 +53,30 @@ flowchart TD
 
 On a frozen 200-case synthetic test split, the full concern detector achieved an F1 score of 0.80 compared with 0.60 when the new concern rules were disabled. It missed 40 of 120 positive cases. The dataset contains correlated variants, and these results do not establish real-world or clinical effectiveness.
 
+
+### Scientific performance — frozen test split
+
+```mermaid
+xychart-beta
+    title "Concern detection F1 (200 synthetic cases)"
+    x-axis ["New rules disabled", "Full Phillis"]
+    y-axis "F1 score" 0 --> 1
+    bar [0.60, 0.80]
+```
+
+| Frozen test metric | New rules disabled | Full Phillis |
+| --- | ---: | ---: |
+| F1 | 0.60 | 0.80 |
+| Precision | 75% | 100% |
+| Recall | 50% | 66.7% |
+| True positives | 60 | 80 |
+| False positives | 20 | 0 |
+| True negatives | 60 | 80 |
+| False negatives | 60 | 40 |
+
+The comparison is a controlled ablation on the same synthetic split, not a comparison against commercial AI assistants. The 200 cases comprise ten scenario families with correlated variants. No live provider or clinical evaluation was conducted.
+
+
 ## Research interests
 
 - AI safety and responsible AI development
