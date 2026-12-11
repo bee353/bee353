@@ -8,6 +8,36 @@ A private experimental AI architecture designed to investigate contextual awaren
 
 Research areas include simulated emotional states, independent harm detection, encrypted persistent memory, event-driven systems, uncertainty and evidence assessment, and reproducible evaluation.
 
+
+## System architecture
+
+```mermaid
+flowchart TD
+    U["User / authenticated dashboard"] --> S["Independent concern assessment"]
+    S -->|Concern raised| P["Protective response"]
+    S -->|Normal turn| C["Conversation controller"]
+    S --> E["Event bus"]
+    E --> H["Heart Engine: simulated affect and pulse"]
+    C --> M["Consent-controlled local memory"]
+    M --> D[("Encrypted note storage")]
+    C --> A["Optional language model / offline responder"]
+    A -->|Model candidate| G["Independent output safety gate"]
+    G --> O["Response"]
+    A -->|Offline response| O
+    P --> O
+    O --> U
+    H --> U
+    O --> R["Reflection and diagnostics"]
+    U --> W["Local research review workspace"]
+    W --> Q["Evidence, uncertainty, research proposals"]
+    Q --> U
+    B["Offline scientific evaluation"] --> V["Research metrics dashboard"]
+    V --> U
+```
+
+*Conceptual data-flow overview of the experimental architecture. Research review does not execute external tasks. Memory sharing with an external model requires separate authorization. The diagram omits implementation details; affect and pulse are simulated.*
+
+
 ## Research milestones
 
 | Milestone | Status |
